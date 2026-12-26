@@ -152,7 +152,6 @@ CityOps/
 
 ## 🚧 Limitations
 
-- Fixed limits: 999 requests, 200 citizens and the latest 12 notifications
 - The city has a fixed set of 16 places
 - Undo/Redo is available only in the dashboard and is cleared when data is loaded
 - Request search can take O(n), because sequential IDs make the tree a chain
@@ -169,4 +168,4 @@ CityOps/
 ## 👤 Author
 
 **Zarish Shahzad**
-Data Structures and Algorithms semester project
+Data Structures and Algorithms Project
