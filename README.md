@@ -168,5 +168,5 @@ CityOps/
 
 ## 👤 Author
 
-**Zarish Shahzad** (B25F0172AI182), BS-AI Orange, PAF-IAST
-Data Structures and Algorithms semester project, submitted to Mr. Muhammad Muddasar Yasin.
+**Zarish Shahzad**
+Data Structures and Algorithms semester project
