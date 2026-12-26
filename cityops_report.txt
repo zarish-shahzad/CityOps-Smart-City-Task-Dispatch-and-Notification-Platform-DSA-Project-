@@ -1,0 +1,74 @@
+CITIZENS
+  1. Ayesha Khan  (home: Market)
+  2. Bilal Ahmed  (home: Bus Depot)
+  3. Sara Malik  (home: Old Town)
+  4. Usman Tariq  (home: Industrial)
+  5. Hina Raza  (home: University)
+  6. Zain Ali  (home: Mall)
+
+REQUESTS
+  #1 [Urgent] Water @ Market (North-West) Done, deadline 12 days, Ayesha Khan - Burst water main
+  #2 [Low] Electricity @ Bus Depot (North-East) Done, deadline 20 days, Bilal Ahmed - Street light out
+  #3 [High] Roads @ Old Town (South-West) Done, deadline 15 days, Sara Malik - Pothole on main road
+  #4 [Low] Sanitation @ Industrial (South-West) Done, deadline 25 days, Usman Tariq - Garbage not collected
+  #5 [Urgent] Electricity @ University (North-East) Done, deadline 8 days, Hina Raza - Transformer sparking
+  #6 [High] Roads @ Mall (South-East) Cancelled, deadline 10 days, Zain Ali - Road flooded
+  #7 [Medium] Emergency @ Airport (South-East) Cancelled, deadline 14 days, Sara Malik - Accident reported
+  #8 [Critical] Emergency @ Railway Stn (South-East) Done, deadline 3 days, Sara Malik - EMERGENCY: Accident reported
+  #9 [Medium] Water @ Old Town (South-West) Cancelled, deadline 5 days, Zain Ali - Water Leakage Problem
+  #10 [Urgent] Electricity @ City Hall (North-West) Cancelled, deadline 2 days, Hina Raza - Elctricity Shortage
+  #11 [Critical] Emergency @ City Hall (North-West) Assigned, deadline 3 days, (unknown caller) - EMERGENCY: Accident of two cars  [crew Fire-Truck-1]
+  #12 [Urgent] Electricity @ Old Town (South-West) Cancelled, deadline 3 days, (unknown caller) - Electricity Shortage
+  #13 [Critical] Emergency @ Market (North-West) Assigned, deadline 3 days, (unknown caller) - EMERGENCY: Accident  [crew Ambulance-1]
+
+CREWS
+  Water-1        at Market       free
+  Water-2        at Riverside    free
+  Elec-1         at Power House  free
+  Elec-2         at Bus Depot    free
+  Road-1         at Old Town     free
+  Road-2         at Stadium      free
+  Sanit-1        at Industrial   free
+  Sanit-2        at Market       free
+  Ambulance-1    at Hospital     BUSY on task #13
+  Ambulance-2    at Railway Stn  free
+  Fire-Truck-1   at Fire Station BUSY on task #11
+  Fire-Truck-2   at Airport      free
+
+RULES
+  Rule: #1 before #3
+  Do the work in this order:
+   1. #1 [Urgent] Water @ Market (North-West) Done, deadline 12 days, Ayesha Khan - Burst water main
+   2. #3 [High] Roads @ Old Town (South-West) Done, deadline 15 days, Sara Malik - Pothole on main road
+
+ROADS (minutes)
+  Hospital     :  Park(4)  Market(5)  Fire Station(2)  City Hall(5)  Old Town(7)  University(5)
+  Market       :  Stadium(3)  City Hall(6)  Hospital(5)
+  Stadium      :  University(7)  Bus Depot(4)  Market(3)
+  University   :  Park(2)  Bus Depot(5)  Stadium(7)  Hospital(5)
+  Fire Station :  City Hall(3)  Water Plant(6)  Hospital(2)
+  City Hall    :  Bus Depot(7)  Old Town(4)  Mall(7)  Fire Station(3)  Market(6)  Hospital(5)
+  Bus Depot    :  Park(5)  Mall(2)  Old Town(5)  City Hall(7)  University(5)  Stadium(4)
+  Park         :  Railway Stn(6)  Bus Depot(5)  University(2)  Hospital(4)
+  Water Plant  :  Old Town(7)  Power House(4)  Fire Station(6)
+  Old Town     :  Mall(5)  Industrial(2)  Power House(5)  Water Plant(7)  Bus Depot(5)  City Hall(4)  Hospital(7)
+  Mall         :  Railway Stn(3)  Riverside(6)  Airport(3)  Old Town(5)  Bus Depot(2)  City Hall(7)
+  Railway Stn  :  Airport(4)  Mall(3)  Park(6)
+  Power House  :  Industrial(5)  Old Town(5)  Water Plant(4)
+  Industrial   :  Riverside(3)  Power House(5)  Old Town(2)
+  Riverside    :  Airport(7)  Industrial(3)  Mall(6)
+  Airport      :  Riverside(7)  Railway Stn(4)  Mall(3)
+
+NOTIFICATIONS (newest first)
+  (71)          [NEW]  All: reopen road Hospital-City Hall
+  (70) [URGENT] [NEW]  All: block road Hospital-City Hall
+  (69) [URGENT] [NEW]  All: block road Hospital-University
+  (68) [URGENT] [NEW]  All: Earthquake Alert
+  (66) [URGENT]        Dept:Emergency: Ambulance-1 dispatched to task #13
+  (65) [URGENT]        Dept:Emergency: EMERGENCY New task #13 at Market
+  (64)                 Dept:Sanitation: Sanit-1 finished task #4
+  (63)                 Citizen:Usman Tariq: Your request #4 is COMPLETED
+  (62)                 Citizen:Usman Tariq: Request #4 assigned, ETA 0 min
+  (61)                 Dept:Sanitation: Sanit-1 dispatched to task #4
+  (60)                 Citizen:(unknown caller): Your request #12 was cancelled
+  (59)                 Dept:Electricity: New task #12 at Old Town
